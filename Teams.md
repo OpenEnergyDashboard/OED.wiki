@@ -1,5 +1,4 @@
 ## Meter Types Team
-* Simon
 * Leo
 * James
 * Jamie
