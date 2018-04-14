@@ -3,6 +3,8 @@ The project is organized into a number of subdirectories. The primary division i
 * Metadata, configs, and deployment information
 * Frontend code
 * Backend code
+* Common code
+* Deployment and Analysis Scripts
 
 ## Metadata
 
@@ -36,3 +38,29 @@ In the root directory, we have several metadata files. These are further organiz
 * the **database** directory contains everything needed to build the database Docker container
 * **.dockerignore** tells the Docker containerization engine which files to ignore
 * **docker-compose.yml** specifies how to collect the database and web Docker containers together into a working deployment
+
+## Frontend Code
+
+All frontend code is stored in `src/client`.
+
+## Backend Code
+
+All backend code is stored in `src/server`, except for the executable server, which is `src/bin/www`.
+
+## Common Code
+
+All common code is stored in `src/common`.
+
+## Scripts
+
+Scripts are stored in `src/scripts`.
+
+The scripts are as follows:
+
+* **checkHeader.sh** verifies that all source files have the MPLv2 legal header. It is run in CI.
+* **checkTypescript.sh** verifies that there are no untyped JavaScript files in the client tree. It is run in CI.
+* **devstart.sh** starts both the webserver and Webpack, in dev mode (watches files and shows interactive
+* **installOED.sh** sets up OED, either for development for production, creating the database schema and installing dependencies
+* **oed.service** is a sample [systemd](https://www.freedesktop.org/wiki/Software/systemd/) unit file which allows Linux system administrators to start OED on startup.
+* **updateMamacMetersOEDCron.bash** is a script meant to be run at regular intervals (for instance, with cron) which updates Mamac-brand pull-type meters.
+* **updateOED.sh** To be run after pulling the latest version from Git. Grabs new dependencies and migrates the database.
