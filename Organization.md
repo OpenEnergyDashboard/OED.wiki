@@ -41,7 +41,7 @@ In the root directory, we have several metadata files. These are further organiz
 
 ## Frontend Code
 
-All frontend code is stored in `src/client`. This is the code that actually runs in the user's web browser. See the [technologies](../Technologies) page for a diagram showing how this code is transpiled and minified prior to delivery.
+All frontend code is stored in `src/client`. This is the code that actually runs in the user's web browser. See the [technologies](./Technologies) page for a diagram showing how this code is transpiled and minified prior to delivery.
 
 This code is contained in several directories:
 * **components** are the React.js components which generate HTML that is displayed on the page. Components can be combined and composed to create the UI that is displayed to the user.
