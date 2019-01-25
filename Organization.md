@@ -41,15 +41,29 @@ In the root directory, we have several metadata files. These are further organiz
 
 ## Frontend Code
 
-All frontend code is stored in `src/client`.
+All frontend code is stored in `src/client`. This is the code that actually runs in the user's web browser. See the [technologies](../Technologies) page for a diagram showing how this code is transpiled and minified prior to delivery.
+
+This code is contained in several directories:
+* **components** are the React.js components which generate HTML that is displayed on the page. Components can be combined and composed to create the UI that is displayed to the user.
+* **containers** connect the React.js components to the application state (managed by Redux) through props and dispatched actions.
+* **actions** are the messages that components send to reducers to change the application state.
+* **reducers** accept messages sent by components and change the global application state accordingly.
+* **types** define the datatypes used throughout the frontend.
 
 ## Backend Code
 
 All backend code is stored in `src/server`, except for the executable server, which is `src/bin/www`.
 
+Beneath that, there are several folders:
+* **routes** contains functions defining the actual URLs that the server provides, which is how the frontend interacts with the server.
+* **models** contains classes which connect JavaScript code to the database so that routes can actually interact with data.
+* **SQL** contains the database queries used by models to talk to the PostgreSQL database.
+* **services** contains scripts used by developers and administrators to modify the data in ways that are inaccessible through the web interface.
+* **migrations** contains SQL files that are used to upgrade between database versions. 
+
 ## Common Code
 
-All common code is stored in `src/common`.
+All common code is stored in `src/common`. This code defines data types which are in shared use between the client and the server.
 
 ## Scripts
 
