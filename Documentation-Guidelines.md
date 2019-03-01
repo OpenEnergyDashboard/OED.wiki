@@ -12,7 +12,7 @@ Every function should have JSDoc comments, beginning with `/**`, which should in
 
 In TypeScript code, it's unnecessary to declare types for `@param` tags.
 
-``js
+```js
 /**
  * Converts pairs of timestamps into an array of TimeIntervals.
  * @param tspairs {[[number, number]]} the pairs of timestamps to be processed
