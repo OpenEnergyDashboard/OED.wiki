@@ -28,6 +28,7 @@ Do your best to use full English sentences. For example, the following could be 
  * Middleware function to force authentication
  * Requires a route to have a valid token or 401
  */
+async function authenticate(req, res, next) {
 ```
 
 as the more readable:
@@ -37,4 +38,5 @@ as the more readable:
  * This middleware function forces requests to provide a valid
  * token. Requests without a valid token will reject with a 401.
  */
+async function authenticate(req, res, next) {
 ```
