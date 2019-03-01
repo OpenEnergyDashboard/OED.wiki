@@ -20,3 +20,21 @@ In TypeScript code, it's unnecessary to declare types for `@param` tags.
  */
 function tspairsToTimeIntervals(tspairs) {
 ```
+
+Do your best to use full English sentences. For example, the following could be rewritten:
+
+```js
+/**
+ * Middleware function to force authentication
+ * Requires a route to have a valid token or 401
+ */
+```
+
+as the more readable:
+
+```js
+/**
+ * This middleware function forces requests to provide a valid
+ * token. Requests without a valid token will reject with a 401.
+ */
+```
