@@ -21,7 +21,7 @@ Description | Meter CSV | Readings CSV | Size of Readings File | Meters included
 Contains actual electric data for four meters on an hourly basis for about 3.5 years (Oct. 2016-Apr. 2020) | [threeYearMeters.csv](testData/threeYearMeters.csv "Three year meters CSV") | [threeYearReadings.csv](testData/threeYearReadings.csv "Three year readings CSV") | 5.8MB | test100-103
 Sample file to edit for your own data | [sampleMeters.csv](testData/sampleMeters.csv "Three year meters CSV") | [sampleReadings.csv](testData/sampleReadings.csv "Three year readings CSV") | 0 MB | XXX
 
-You will need to download two files in one row for this process: a meter CSV and a readings CSV. Note you can load as many test data files as you want into a single OED instance.
+You will need to download two files in one row for this process: a meter CSV and a readings CSV. Usually clicking on the link in a web browser opens the file in the web browser (could not find a way to force download as in HTML since this is in markdown). In this case you need to use the standard click option to save the linked file. Note you can load as many test data files as you want into a single OED instance.
 
 ## Loading the data into your OED
 
