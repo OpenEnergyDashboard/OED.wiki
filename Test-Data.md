@@ -29,7 +29,7 @@ You will want to have OED running during this process. Start it with Docker as d
 
 ### Where to put the CSV files
 
-When you run Docker, it containerizes the work. In order to make the database changes last between runs, the OED setup has the database information stored into a file in your OED installation. This is located at \<your OED main directory\>/postgres-data/. The OED main directory is the one with the README.md, etc. When PostgreSQL looks for files to load when you use Docker with OED it will look in this directory (<your OED main directory\>/postgres-data/). Thus, you need to place all the CSV files you will load there.
+When you run Docker, it containerizes the work. In order to make the database changes last between runs, the OED setup has the database information stored into a file in your OED installation. This is located at \<your OED main directory\>/postgres-data/. The OED main directory is the one with the README.md, etc. When PostgreSQL looks for files to load when you use Docker with OED it will look in this directory (<your OED main directory\>/postgres-data/). Thus, you need to place all the CSV files you will load there. Note that depending on your setup (so far only seen on some Linux-based systems), the postgres-data/ directory may not be owned by your user and you may not have permission to write on this directory. If this is the case you will need to use the superuser (su or sudo) to move the CSV files into that directory.
 
 ### How to run the docker-compose commands
 
