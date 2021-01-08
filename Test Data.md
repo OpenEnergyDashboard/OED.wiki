@@ -14,7 +14,7 @@ The data sets use a fixed meter_id in the database starting at 100 and larger va
 
 The meter CSV file is always small but some readings CSV files can be large so the size is given for those.
 
-Here are the types of test data we have:
+Here are the types of test data we have (these files are compatible with the OED database in development as of 8 January 2021 and we try update them whenever changes are needed):
 
 Description | Meter CSV | Readings CSV | Size of Readings File | Meters included
 ----------- | --------- | ------------ | --------------------- | ---------------
@@ -61,9 +61,9 @@ You will now add readings data for the meters you just added. These files all ha
 
 You can download the sample data from the table above. It is important as you edit the files to leave the first header line unchanged. Here is how to edit these files:
 
-1. metersSample.csv: You can set id to anything you want as long as it is not a number of a current meter in the database. If it is, you will get an error during the process and the meters will not be added. Make name whatever you want to show in the meter list. Give each meter a unique ipaddress but it does not matter what it is as long as it is unique. The enabled, displayable and meter_type values should stay as they are. You can duplicated the second line as many times as you want more meters and edit appropriately. There are two readings in the sample file to show that this is common.
+1. metersSample.csv: You can set id to anything you want as long as it is not a number of a current meter in the database. If it is, you will get an error during the process and the meters will not be added. Make name whatever you want to show in the meter list. Give each meter a unique ipaddress but it does not matter what it is as long as it is unique. Set the name and identifer to what you want OED to display as the name of this meter (both can be the same). The enabled, displayable and meter_type values should stay as they are. You can duplicated the second line as many times as you want more meters and edit appropriately. There are two readings in the sample file to show that this is common.
 2. readingsSample.csv: Set meter_id to match the id from metersSample.csv for the meter for this reading. Set the reading column to the value you want for this reading. Set start_timestamp and end_timestamp to be the beginning and end time of the reading. Note that normally the end time of the previous point is equal to the start time of the next point in real meter data. You can put in as many lines as you want with readings and for any number of valid meters. Please note that if you don't put in readings for a meter then you may get unexpected results when you graph that meter in OED.
 
 ## Help
 
-You should now be done and have the test data in your OED development system. If something did not work then you can seek help from the project by contacting us at (mailto:OpenEnergyDashboard@gmail.com).
+You should now be done and have the test data in your OED development system. If something did not work then you can seek help from the project by contacting us at (mailto:developer@openenergydashboard.org).
