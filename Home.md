@@ -1,7 +1,1 @@
-Welcome to the OED Wiki! This is a place for developers to discuss resources and the project.
-
-## What is OED?
-
-The Open Energy Dashboard is a web application in two parts: the server, which uses Node.JS and PostgreSQL, and the frontend, which uses TypeScript, React, and Redux.
-
-Learn about the [project organization](https://github.com/OpenEnergyDashboard/OED/wiki/Organization), or learn about which [technologies](https://github.com/OpenEnergyDashboard/OED/wiki/Technologies) we use and why.
+The OED Wiki has been replaced with the [developer web pages](https://openenergydashboard.github.io/developer/index.html).
